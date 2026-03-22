@@ -1,0 +1,201 @@
+/* 1. Global Reset & Typography */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    display: flex;
+    flex-direction: column;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* 2. Hero Section */
+.hero-section {
+    background-color: #1F2937; /* Dark background from image */
+    color: #F9FAF8;
+    padding-bottom: 80px;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 900;
+    color: #F9FAF8;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #E5E7EB;
+    font-size: 18px;
+}
+
+.hero-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 50px;
+    gap: 50px;
+}
+
+.hero-main {
+    flex: 1;
+}
+
+.hero-title {
+    font-size: 48px;
+    font-weight: 900;
+    margin-bottom: 10px;
+}
+
+.hero-secondary {
+    font-size: 18px;
+    color: #E5E7EB;
+    margin-bottom: 25px;
+    line-height: 1.4;
+}
+
+.hero-placeholder {
+    flex: 1;
+    background-color: #6d727a;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+}
+
+/* 3. Buttons */
+.btn-primary {
+    background-color: #3882F6; /* Blue button color */
+    color: white;
+    border: none;
+    padding: 10px 35px;
+    border-radius: 8px;
+    font-weight: 900;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.btn-outline {
+    background: transparent;
+    border: 2px solid white;
+    color: white;
+    padding: 8px 30px;
+    border-radius: 8px;
+    font-weight: 900;
+    cursor: pointer;
+}
+
+/* 4. Information Section */
+.info-section {
+    padding: 60px 0 100px 0;
+    text-align: center;
+}
+
+.info-header {
+    font-size: 36px;
+    font-weight: 900;
+    color: #1F2937;
+    margin-bottom: 40px;
+}
+
+.info-grid {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+.info-card {
+    width: 150px;
+}
+
+.illustration-box {
+    width: 150px;
+    height: 150px;
+    border: 4px solid #3882F6;
+    border-radius: 15px;
+    margin-bottom: 15px;
+}
+
+.info-card p {
+    color: #4b5563;
+    font-size: 16px;
+}
+
+/* 5. Quote Section */
+.quote-section {
+    background-color: #E5E7EB;
+    padding: 100px 0;
+}
+
+.container-small {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.quote-content {
+    font-size: 36px;
+    font-weight: 300; /* Light weight for the quote */
+    font-style: italic;
+    color: #1F2937;
+    margin-bottom: 10px;
+}
+
+.quote-author {
+    display: block;
+    text-align: right;
+    font-size: 24px;
+    font-weight: 900;
+    color: #1F2937;
+}
+
+/* 6. Call to Action (CTA) */
+.cta-section {
+    padding: 80px 0;
+}
+
+.cta-banner {
+    background-color: #3882F6;
+    margin: 0 15%;
+    padding: 50px 100px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+}
+
+.cta-text h3 {
+    font-size: 24px;
+    font-weight: 900;
+    margin-bottom: 5px;
+}
+
+/* 7. Footer */
+.main-footer {
+    background-color: #1F2937;
+    color: #F9FAF8;
+    text-align: center;
+    padding: 40px 0;
+}
